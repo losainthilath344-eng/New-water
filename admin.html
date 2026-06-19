@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONE Water — Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Lao:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body class="admin-body">
+
+  <!-- ===================== TOP BAR ===================== -->
+  <header class="admin-top">
+    <div class="admin-top__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">◯</span>
+        <span class="brand__text">Losa<span class="brand__sub">ADMIN&nbsp;·&nbsp;ONE&nbsp;WATER</span></span>
+      </a>
+      <div class="admin-top__actions">
+        <a href="index.html" class="btn btn--glass btn--sm" data-i18n="admin.storefront">← Storefront</a>
+        <button class="btn btn--glass btn--sm" id="refreshBtn" data-i18n="admin.refresh">↻ Refresh</button>
+        <button class="btn btn--danger btn--sm" id="clearBtn" data-i18n="admin.clearAll">Clear All</button>
+
+        <!-- Language switcher (shares the same saved language as the storefront) -->
+        <div class="lang" id="langSwitch">
+          <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="lang__globe">🌐</span>
+            <span id="langCurrent">EN</span>
+            <span class="lang__caret">▾</span>
+          </button>
+          <div class="lang__menu" id="langMenu" role="menu">
+            <button class="lang__item" data-lang="lo" role="menuitem">🇱🇦 ລາວ</button>
+            <button class="lang__item" data-lang="th" role="menuitem">🇹🇭 ไทย</button>
+            <button class="lang__item" data-lang="en" role="menuitem">🇬🇧 English</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-wrap">
+
+    <!-- ===================== STATS ===================== -->
+    <section class="stats-row">
+      <div class="stat-card stat-card--blue">
+        <div class="stat-card__label" data-i18n="admin.stat.total">Total Orders</div>
+        <div class="stat-card__value" id="statTotal">0</div>
+      </div>
+      <div class="stat-card stat-card--paid">
+        <div class="stat-card__label" data-i18n="admin.stat.paid">Paid Orders</div>
+        <div class="stat-card__value" id="statPaid">0</div>
+      </div>
+      <div class="stat-card stat-card--unpaid">
+        <div class="stat-card__label" data-i18n="admin.stat.unpaid">Unpaid Orders</div>
+        <div class="stat-card__value" id="statUnpaid">0</div>
+      </div>
+      <div class="stat-card stat-card--paid">
+        <div class="stat-card__label" data-i18n="admin.stat.revenue">Revenue Collected</div>
+        <div class="stat-card__value" id="statRevenue">0</div>
+      </div>
+      <div class="stat-card stat-card--unpaid">
+        <div class="stat-card__label" data-i18n="admin.stat.pending">Pending Amount</div>
+        <div class="stat-card__value" id="statPending">0</div>
+      </div>
+    </section>
+
+    <!-- ===================== TABLE A: PAID ===================== -->
+    <section class="panel">
+      <div class="panel__head">
+        <h2 class="panel__title">
+          <span class="badge badge--paid">Paid · ຈ່າຍແລ້ວ</span>
+          <span data-i18n="admin.paidTitle">Paid Orders</span>
+        </h2>
+        <span class="panel__count" id="paidCount">0</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="th.order">Order</th>
+              <th data-i18n="th.customer">Customer</th>
+              <th data-i18n="th.item">Item</th>
+              <th data-i18n="th.payment">Payment</th>
+              <th data-i18n="th.amount">Amount</th>
+              <th data-i18n="th.status">Status</th>
+              <th data-i18n="th.actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="paidTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================== TABLE B: UNPAID ===================== -->
+    <section class="panel">
+      <div class="panel__head">
+        <h2 class="panel__title">
+          <span class="badge badge--unpaid">Unpaid · ບໍ່ທັນຈ່າຍ</span>
+          <span data-i18n="admin.unpaidTitle">Pending / Unpaid Orders</span>
+        </h2>
+        <span class="panel__count" id="unpaidCount">0</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="th.order">Order</th>
+              <th data-i18n="th.customer">Customer</th>
+              <th data-i18n="th.item">Item</th>
+              <th data-i18n="th.payment">Payment</th>
+              <th data-i18n="th.amount">Amount</th>
+              <th data-i18n="th.status">Status</th>
+              <th data-i18n="th.actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="unpaidTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>

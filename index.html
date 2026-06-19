@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONE Water — Pure. Premium. Antigravity.</title>
+  <meta name="description" content="ONE Water by Losa — premium drinking water, sleek and refreshing. Order online with QR or Cash on Delivery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Noto+Sans+Lao:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="brand" aria-label="Losa ONE Water home">
+        <span class="brand__mark">◯</span>
+        <span class="brand__text">Losa<span class="brand__sub">ONE&nbsp;Water</span></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link" data-i18n="nav.home">Home</a>
+        <a href="#products" class="nav__link" data-i18n="nav.products">Products</a>
+        <a href="#about" class="nav__link" data-i18n="nav.about">About</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a>
+        <a href="admin.html" class="nav__link nav__link--ghost" data-i18n="nav.admin">Admin</a>
+
+        <!-- Language switcher -->
+        <div class="lang" id="langSwitch">
+          <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="lang__globe">🌐</span>
+            <span id="langCurrent">EN</span>
+            <span class="lang__caret">▾</span>
+          </button>
+          <div class="lang__menu" id="langMenu" role="menu">
+            <button class="lang__item" data-lang="lo" role="menuitem">🇱🇦 ລາວ</button>
+            <button class="lang__item" data-lang="th" role="menuitem">🇹🇭 ไทย</button>
+            <button class="lang__item" data-lang="en" role="menuitem">🇬🇧 English</button>
+          </div>
+        </div>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <!-- Insert your Vanta.js "Antigravity" fluid 3D animation target here -->
+    <div id="vanta-bg" class="hero__vanta"></div>
+
+    <!-- Decorative gradient orbs (pure CSS, safe to keep behind your 3D bg) -->
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+
+    <div class="hero__content">
+      <div class="hero__copy">
+        <span class="hero__eyebrow" data-i18n="hero.eyebrow">Pure mineral hydration</span>
+        <h1 class="hero__title" data-i18n-html="hero.title">
+          Drink the <span class="grad-text">future</span><br />
+          of water.
+        </h1>
+        <p class="hero__lead" data-i18n="hero.lead">
+          ONE Water is crafted for those who want more than hydration — a clean,
+          weightless taste with an effortless, premium feel.
+        </p>
+        <div class="hero__cta">
+          <a href="#products" class="btn btn--primary" data-i18n="btn.order">Order Now</a>
+          <a href="#about" class="btn btn--glass" data-i18n="btn.discover">Discover ONE</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat"><strong>0.0</strong><span data-i18n="hero.stat1">pH balanced</span></div>
+          <div class="stat"><strong>100%</strong><span data-i18n="hero.stat2">Recyclable</span></div>
+          <div class="stat"><strong>24/7</strong><span data-i18n="hero.stat3">Delivery</span></div>
+        </div>
+      </div>
+
+      <!-- Absolute-positioned product image placeholder -->
+      <div class="hero__product">
+        <img src="ep2.png" alt="ONE Water bottle" class="hero__bottle" id="heroBottle" />
+        <div class="hero__glow"></div>
+      </div>
+    </div>
+
+    <a href="#products" class="hero__scroll" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===================== PRODUCTS ===================== -->
+  <section class="section" id="products">
+    <div class="section__head">
+      <span class="section__eyebrow" data-i18n="products.eyebrow">Our Collection</span>
+      <h2 class="section__title" data-i18n="products.title">Choose your ONE</h2>
+      <p class="section__sub" data-i18n="products.sub">Premium water, delivered cold to your door.</p>
+    </div>
+
+    <!-- Products are rendered by script.js so the catalog stays in one place -->
+    <div class="grid" id="productGrid"></div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about" id="about">
+    <div class="about__media">
+      <div class="about__card">
+        <span class="about__big">ONE</span>
+        <span class="about__small" data-i18n="about.tagline">Source. Purity. Taste.</span>
+      </div>
+    </div>
+    <div class="about__copy">
+      <span class="section__eyebrow" data-i18n="about.eyebrow">About Losa</span>
+      <h2 class="section__title" data-i18n="about.title">Water, reimagined.</h2>
+      <p data-i18n="about.text">
+        Losa ONE Water is sourced and purified through a multi-stage process to
+        deliver a crisp, weightless finish. Every bottle is designed to feel as
+        premium as it tastes — clean lines, refreshing blues, zero compromise.
+      </p>
+      <ul class="about__list">
+        <li data-i18n="about.li1">Multi-stage purification &amp; mineral balancing</li>
+        <li data-i18n="about.li2">Sleek, fully recyclable packaging</li>
+        <li data-i18n="about.li3">Fast local delivery across the city</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact" id="contact">
+    <div class="contact__inner">
+      <h2 class="section__title" data-i18n="contact.title">Stay hydrated with us</h2>
+      <p data-i18n="contact.text">Questions about an order? Reach us anytime.</p>
+      <a href="https://facebook.com/Onewater" target="_blank" rel="noopener" class="btn btn--primary" data-i18n="contact.btn">
+        Message us on Facebook · Onewater
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="brand">
+        <span class="brand__mark">◯</span>
+        <span class="brand__text">Losa<span class="brand__sub">ONE&nbsp;Water</span></span>
+      </div>
+      <p>© <span id="year"></span> Losa — ONE Water. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a href="admin.html" class="footer__admin" data-i18n="footer.admin">Admin Dashboard →</a>
+    </div>
+  </footer>
+
+  <!-- ===================== CHECKOUT MODAL ===================== -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal__overlay" data-close></div>
+
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+
+      <!-- STEP 1: details + payment choice -->
+      <div class="modal__step" id="stepDetails">
+        <h3 class="modal__title" id="modalTitle" data-i18n="modal.checkout">Checkout</h3>
+
+        <div class="order-summary" id="orderSummary"></div>
+
+        <div class="field">
+          <label for="custName" data-i18n="field.name">Full name</label>
+          <input type="text" id="custName" data-i18n-ph="ph.name" placeholder="e.g. Somchai P." autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="custPhone" data-i18n="field.phone">Phone number</label>
+          <input type="tel" id="custPhone" data-i18n-ph="ph.phone" placeholder="e.g. 020 5555 5555" autocomplete="tel" />
+        </div>
+        <div class="field">
+          <label for="custAddress" data-i18n="field.address">Delivery address</label>
+          <textarea id="custAddress" rows="2" data-i18n-ph="ph.address" placeholder="Street, village, city"></textarea>
+        </div>
+
+        <div class="field">
+          <label data-i18n="field.qty">Quantity</label>
+          <div class="qty">
+            <button type="button" class="qty__btn" id="qtyMinus">−</button>
+            <input type="number" id="custQty" value="1" min="1" max="99" />
+            <button type="button" class="qty__btn" id="qtyPlus">+</button>
+          </div>
+        </div>
+
+        <h4 class="modal__subtitle" data-i18n="modal.paymethod">Payment method</h4>
+        <div class="pay-options">
+          <label class="pay-opt">
+            <input type="radio" name="payment" value="qr" checked />
+            <div class="pay-opt__body">
+              <span class="pay-opt__icon">▦</span>
+              <div>
+                <strong data-i18n="pay.qr.title">Pay via QR Code</strong>
+                <small data-i18n-html="pay.qr.note">Online · status saved as <em>Paid (ຈ່າຍແລ້ວ)</em></small>
+              </div>
+            </div>
+          </label>
+
+          <label class="pay-opt">
+            <input type="radio" name="payment" value="cash" />
+            <div class="pay-opt__body">
+              <span class="pay-opt__icon">₭</span>
+              <div>
+                <strong data-i18n="pay.cash.title">Pay Later / Cash on Delivery</strong>
+                <small data-i18n-html="pay.cash.note">Offline · status saved as <em>Unpaid (ບໍ່ທັນຈ່າຍ)</em></small>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <p class="modal__error" id="formError"></p>
+        <button class="btn btn--primary btn--block" id="continueBtn" data-i18n="btn.continue">Continue</button>
+      </div>
+
+      <!-- STEP 2: QR payment -->
+      <div class="modal__step is-hidden" id="stepQR">
+        <h3 class="modal__title" data-i18n="qr.title">Scan to pay</h3>
+        <p class="modal__hint" data-i18n="qr.hint">Scan the QR code with your banking app, then confirm.</p>
+        <div class="qr-box">
+          <!-- Mock QR (generated via public QR API as a placeholder image) -->
+          <img id="qrImage" alt="Payment QR code" />
+          <div class="qr-amount"><span data-i18n="qr.total">Total:</span> <strong id="qrAmount">0</strong> ₭</div>
+        </div>
+        <div class="modal__actions">
+          <button class="btn btn--glass" id="qrBack" data-i18n="btn.back">← Back</button>
+          <button class="btn btn--primary" id="confirmPaymentBtn" data-i18n="btn.confirm">Confirm Payment</button>
+        </div>
+      </div>
+
+      <!-- STEP 3: receipt -->
+      <div class="modal__step is-hidden" id="stepReceipt">
+        <div class="receipt" id="receipt"></div>
+        <div class="modal__actions">
+          <button class="btn btn--glass" id="printReceiptBtn" data-i18n="btn.print">Print</button>
+          <button class="btn btn--primary" id="doneBtn" data-i18n="btn.done">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
